@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "honey-hen-frost-dates-planting-window/frost-dates",
+	"version": "1.0.0",
+	"title": "Honey Hen Frost Dates & Planting Window",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Visitors enter a US ZIP code to see their hardiness zone, average frost dates and what to plant now.",
+	"keywords": [ "frost", "garden", "planting", "zone", "vegetable" ],
+	"textdomain": "honey-hen-frost-dates-planting-window",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"zone": {
+			"type": "string",
+			"default": ""
+		},
+		"showTasks": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide" ]
+	},
+	"editorScript": "file:./editor.js"
+}
